@@ -50,7 +50,7 @@ Penetration Testing    ████████░░░░░░  60%
 - ✅ **CompTIA Security+** (SY0-701)
 - ✅ **TryHackMe** — Jr. Penetration Tester
 - 🔄 **eJPT** — in progress
-- 📅 **CySA+** — planned Q3 2025
+- 📅 **CySA+** — planned Q3 2026
 
 ---
 
