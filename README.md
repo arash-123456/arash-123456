@@ -4,7 +4,7 @@
 $ whoami
 > SOC Analyst | Threat Hunter | Detection Engineer
 > Location: Germany 🇩🇪 | TryHackMe: Jr. Penetration Tester
-> Certifications: CompTIA Security+ (SY0-701)
+> Certifications: CompTIA Security+ | Fortinet FCA | ISO/IEC 27001 Foundations
 ```
 
 ---
@@ -38,9 +38,18 @@ Penetration Testing    ████████░░░░░░  60%
 
 ## 🏅 Certifications
 
-- ✅ **CompTIA Security+** (SY0-701)
-- ✅ **TryHackMe** — Jr. Penetration Tester
+- ✅ **CompTIA Security+ ce** (SY0-701) — valid through 2029
+- ✅ **Fortinet Certified Associate (FCA) – Cybersecurity** · **FortiGate 7.6 Operator**
+- ✅ **ISO/IEC 27001:2022 ISMS Foundations** · **ISO/IEC 42001:2023 AIMS Foundations**
+- ✅ **Google Cloud Computing Foundations** Certificate
 - 📅 **CySA+** — planned 2027
+
+## 🎓 Training & SOC Experience
+
+- 🛡️ **CS VISOR Cyber Academy** — 33-week Cyber Security Analyst program (1,235 h), incl. a 13-week SOC internship (Tier 1/2) with Splunk ES, IBM QRadar, CrowdStrike and Microsoft Defender
+- 🎯 **TryHackMe** (Top 1%) — SOC Level 1 · Jr Penetration Tester · Cyber Security 101 · Web Fundamentals
+- 🧭 **Cisco** — Junior Cybersecurity Analyst & Cybersecurity Defense Analyst career paths
+- 📊 **Splunk Education** — Search Under the Hood · Using Fields · Knowledge Objects · Dashboards · ES 8.0 for the Splunk SOC
 
 ---
 
