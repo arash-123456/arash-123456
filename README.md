@@ -4,7 +4,7 @@
 $ whoami
 > SOC Analyst | Threat Hunter | Detection Engineer
 > Location: Germany 🇩🇪 | TryHackMe: Jr. Penetration Tester
-> Certifications: CompTIA Security+ (SY0-701) | eJPT (in progress)
+> Certifications: CompTIA Security+ (SY0-701)
 ```
 
 ---
@@ -40,8 +40,7 @@ Penetration Testing    ████████░░░░░░  60%
 
 - ✅ **CompTIA Security+** (SY0-701)
 - ✅ **TryHackMe** — Jr. Penetration Tester
-- 🔄 **eJPT** — in progress
-- 📅 **CySA+** — planned Q3 2026
+- 📅 **CySA+** — planned 2027
 
 ---
 
